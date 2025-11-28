@@ -1,0 +1,420 @@
+# https://chatgpt.com/c/6921a393-120c-832d-a926-172ac9f80ce8  
+
+categories:
+- id: 100
+  name: Spiritueux
+  parent_id: null
+
+- id: 101
+  name: Absinthe
+  parent_id: 100
+
+- id: 102
+  name: Eau-de-vie
+  parent_id: 100
+
+- id: 103
+  name: Eau-de-vie de fruits
+  parent_id: 102
+
+- id: 104
+  name: Eau-de-vie de marc / de vin
+  parent_id: 102
+
+- id: 110
+  name: Whisky
+  parent_id: 100
+
+- id: 111
+  name: Whisky écossais
+  parent_id: 110
+
+- id: 112
+  name: Whisky irlandais
+  parent_id: 110
+
+- id: 113
+  name: Bourbon
+  parent_id: 110
+
+- id: 114
+  name: Whisky japonais
+  parent_id: 110
+
+- id: 115
+  name: Whisky français
+  parent_id: 110
+
+- id: 120
+  name: Rhum
+  parent_id: 100
+
+- id: 121
+  name: Rhum blanc
+  parent_id: 120
+
+- id: 122
+  name: Rhum ambré
+  parent_id: 120
+
+- id: 123
+  name: Rhum vieux
+  parent_id: 120
+
+- id: 130
+  name: Tequila
+  parent_id: 100
+
+- id: 131
+  name: Mezcal
+  parent_id: 100
+
+- id: 140
+  name: Gin
+  parent_id: 100
+
+- id: 150
+  name: Vodka
+  parent_id: 100
+
+- id: 160
+  name: Cognac
+  parent_id: 100
+
+- id: 161
+  name: Armagnac
+  parent_id: 100
+
+- id: 162
+  name: Calvados
+  parent_id: 100
+
+- id: 170
+  name: Cachaça
+  parent_id: 100
+
+# Apéritifs, liqueurs, vins fortifiés
+
+- id: 200
+  name: Apéritifs & digestifs
+  parent_id: null
+
+- id: 201
+  name: Liqueur (générique)
+  parent_id: 200
+
+- id: 202
+  name: Grand Marnier
+  parent_id: 201
+
+- id: 203
+  name: Liqueur de cassis
+  parent_id: 201
+
+- id: 204
+  name: Amaretto
+  parent_id: 201
+
+- id: 205
+  name: Limoncello
+  parent_id: 201
+
+- id: 206
+  name: Triple sec
+  parent_id: 201
+
+- id: 207
+  name: Chartreuse
+  parent_id: 201
+
+- id: 208
+  name: Crème de menthe
+  parent_id: 201
+
+- id: 210
+  name: Vermouth
+  parent_id: 200
+
+- id: 211
+  name: Vermouth sec
+  parent_id: 210
+
+- id: 212
+  name: Vermouth rouge
+  parent_id: 210
+
+- id: 220
+  name: Amer / bitters
+  parent_id: 200
+
+- id: 221
+  name: Suze
+  parent_id: 220
+
+- id: 222
+  name: Amer type Campari
+  parent_id: 220
+
+- id: 230
+  name: Pastis
+  parent_id: 200
+
+- id: 231
+  name: Autres anisés
+  parent_id: 230
+
+- id: 240
+  name: Apéritif à base de vin
+  parent_id: 200
+
+- id: 241
+  name: Pineau des Charentes
+  parent_id: 240
+
+- id: 242
+  name: Porto
+  parent_id: 240
+
+- id: 243
+  name: Xérès / Sherry
+  parent_id: 240
+
+- id: 244
+  name: Marsala
+  parent_id: 240
+
+# Vins et effervescents
+
+- id: 300
+  name: Vins
+  parent_id: null
+
+- id: 301
+  name: Vin rouge
+  parent_id: 300
+
+- id: 302
+  name: Vin blanc
+  parent_id: 300
+
+- id: 303
+  name: Vin rosé
+  parent_id: 300
+
+- id: 310
+  name: Vin doux naturel
+  parent_id: 300
+
+- id: 320
+  name: Vin mousseux
+  parent_id: 300
+
+- id: 321
+  name: Champagne
+  parent_id: 320
+
+- id: 322
+  name: Crémant
+  parent_id: 320
+
+- id: 323
+  name: Prosecco
+  parent_id: 320
+
+- id: 324
+  name: Sekt
+  parent_id: 320
+
+- id: 325
+  name: Cava
+  parent_id: 320
+
+# Bières & cidres
+
+- id: 400
+  name: Bières & cidres
+  parent_id: null
+
+- id: 401
+  name: Bière
+  parent_id: 400
+
+- id: 402
+  name: Bière blonde / lager
+  parent_id: 401
+
+- id: 403
+  name: Bière ambrée
+  parent_id: 401
+
+- id: 404
+  name: Bière brune
+  parent_id: 401
+
+- id: 405
+  name: Bière blanche
+  parent_id: 401
+
+- id: 406
+  name: IPA
+  parent_id: 401
+
+- id: 407
+  name: Stout / porter
+  parent_id: 401
+
+- id: 408
+  name: Bière forte
+  parent_id: 401
+
+- id: 409
+  name: Bière sans alcool
+  parent_id: 401
+
+- id: 420
+  name: Cidre
+  parent_id: 400
+
+- id: 421
+  name: Cidre brut
+  parent_id: 420
+
+- id: 422
+  name: Cidre doux
+  parent_id: 420
+
+- id: 423
+  name: Poiré
+  parent_id: 420
+
+# Softs gazeux
+
+- id: 500
+  name: Boissons gazeuses sans alcool
+  parent_id: null
+
+- id: 501
+  name: Cola
+  parent_id: 500
+
+- id: 502
+  name: Limonade
+  parent_id: 500
+
+- id: 503
+  name: Soda orange
+  parent_id: 500
+
+- id: 504
+  name: Ginger beer (sans alcool)
+  parent_id: 500
+
+- id: 505
+  name: Eau tonique
+  parent_id: 500
+
+- id: 506
+  name: Soda aux agrumes
+  parent_id: 500
+
+- id: 507
+  name: Boisson énergétique
+  parent_id: 500
+
+- id: 508
+  name: Soda light / sans sucre
+  parent_id: 500
+
+- id: 509
+  name: Soda au gingembre
+  parent_id: 500
+
+# Jus, eaux, lait, chaud
+
+- id: 600
+  name: Jus & nectars
+  parent_id: null
+
+- id: 601
+  name: Jus d'orange
+  parent_id: 600
+
+- id: 602
+  name: Jus de pomme
+  parent_id: 600
+
+- id: 603
+  name: Jus d'ananas
+  parent_id: 600
+
+- id: 604
+  name: Jus de tomate
+  parent_id: 600
+
+- id: 605
+  name: Nectar de fruits
+  parent_id: 600
+
+- id: 610
+  name: Smoothie
+  parent_id: 600
+
+- id: 620
+  name: Lait & boissons lactées
+  parent_id: null
+
+- id: 621
+  name: Lait animal
+  parent_id: 620
+
+- id: 622
+  name: Lait végétal
+  parent_id: 620
+
+- id: 630
+  name: Eaux
+  parent_id: null
+
+- id: 631
+  name: Eau plate
+  parent_id: 630
+
+- id: 632
+  name: Eau pétillante
+  parent_id: 630
+
+- id: 640
+  name: Café & dérivés
+  parent_id: null
+
+- id: 641
+  name: Café filtre
+  parent_id: 640
+
+- id: 642
+  name: Expresso
+  parent_id: 640
+
+- id: 643
+  name: Cappuccino
+  parent_id: 640
+
+- id: 650
+  name: Thés, infusions, Antésite & sirops
+  parent_id: null
+
+- id: 651
+  name: Thé chaud
+  parent_id: 650
+
+- id: 652
+  name: Thé glacé
+  parent_id: 650
+
+- id: 653
+  name: Antésite
+  parent_id: 650
+
+- id: 654
+  name: Sirops
+  parent_id: 650
