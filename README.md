@@ -1,6 +1,8 @@
 # Menu
 Menu of the drinks available at home.
 
+# Concept
+
 ## YAML properties
   - id : unique id
   - name : displayed name
@@ -18,7 +20,7 @@ Menu of the drinks available at home.
 
 Add a property at the end of each yaml file :
 ```bash
-for file in /Users/david/Documents/Menu/data/drinks/*.yaml; do
+for file in data/drinks/*.yaml; do
     printf "for_guests: true\n" >> "$file"
 done
 ```
@@ -30,6 +32,10 @@ Nomenclature des fichiers YAML
 - Primary key = <category id sur 3 chiffres><nombre sur 3 chiffres>
 - Exemple :
   - catégorie eau plate `631`, `id=000` `631000_eau-plate.yaml`
+
+
+
+# Installation
 
 ## Check if port is used
 ```bash
@@ -52,7 +58,7 @@ brew services list
 ```
 
 ## Run php server
-`/opt/homebrew/bin/php -S 0.0.0.0:8000 --docroot "/Users/david/Documents/Menu"`
+/opt/homebrew/bin/php -S 0.0.0.0:8001 --docroot .
 
 
 ## Liste des fichiers
@@ -66,21 +72,13 @@ brew services list
 - drinks7.php : Capitalise the first lettre of a each entry.
 
 
-## Production
-/opt/homebrew/bin/php -S 0.0.0.0:8001 --docroot "/Users/david/Documents/Menu"
-
-
-## Qr code generation
+## Install php dependencies
 ```bash
-brew install qrencode
-qrencode --size 10 -o "/Users/david/Desktop/Qr code menu.png" "https://davidschwartz.fr/menu"
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php -r "if (hash_file('sha384', 'composer-setup.php') === 'c8b085408188070d5f52bcfe4ecfbee5f727afa458b2573b8eaaf77b3419b0bf2768dc67c86944da1544f06fa544fd47') { echo 'Installer verified'.PHP_EOL; } else { echo 'Installer corrupt'.PHP_EOL; unlink('composer-setup.php'); exit(1); }"
+php composer-setup.php
+php -r "unlink('composer-setup.php');"
+php composer.phar init
+php composer.phar require symfony/yaml:^4.4
+php composer.phar update symfony/yaml
 ```
-
-## Favicon
-Procedure : 
-1. favicon.rtf
-2. Take screenshot
-3. Create square blank image (GIMP) favicon.xcf
-4. Paste the screenshot as layer (Cmd+Opt+O)
-5. Export as > favicon.ico
-
