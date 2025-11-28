@@ -3,3 +3,5 @@ data/drinks/*.yaml
 /vendor/
 .DS_Store
 audio/*
+README-David.md
+composer.phar
