@@ -2,3 +2,4 @@ data/drinks/*.yaml
 !data/drinks/207000_chartreuse.yaml
 /vendor/
 .DS_Store
+audio/*
