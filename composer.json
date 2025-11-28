@@ -1,0 +1,14 @@
+{
+    "name": "david/menu",
+    "description": "Drinks menu for guests",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "David Schwartz"
+        }
+    ],
+    "require": {
+        "symfony/yaml": "^4.4"
+    }
+}
