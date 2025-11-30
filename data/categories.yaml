@@ -45,6 +45,14 @@ categories:
   name: Whisky français
   parent_id: 110
 
+- id: 116
+  name: Whisky gallois
+  parent_id: 110
+
+- id: 117
+  name: Whisky américain
+  parent_id: 110
+
 - id: 120
   name: Rhum
   parent_id: 100
@@ -61,6 +69,22 @@ categories:
   name: Rhum vieux
   parent_id: 120
 
+- id: 124
+  name: Rhum épicé
+  parent_id: 120
+
+- id: 125
+  name: Rhum traditionnel
+  parent_id: 120
+
+- id: 126
+  name: Rhum agricoles
+  parent_id: 120
+
+- id: 127
+  name: Rhum arrangé
+  parent_id: 120
+
 - id: 130
   name: Tequila
   parent_id: 100
@@ -72,6 +96,22 @@ categories:
 - id: 140
   name: Gin
   parent_id: 100
+
+- id: 141
+  name: London Dry Gin
+  parent_id: 140
+
+- id: 142
+  name: Gin Contemporain
+  parent_id: 140
+
+- id: 143
+  name: Gin aromatisé
+  parent_id: 140
+
+- id: 144
+  name: Genever
+  parent_id: 140
 
 - id: 150
   name: Vodka
@@ -93,6 +133,10 @@ categories:
   name: Cachaça
   parent_id: 100
 
+- id: 180
+  name: Aquavit
+  parent_id: 100
+
 # Apéritifs, liqueurs, vins fortifiés
 
 - id: 200
@@ -104,23 +148,23 @@ categories:
   parent_id: 200
 
 - id: 202
-  name: Grand Marnier
+  name: Liqueur d’agrumes
   parent_id: 201
 
 - id: 203
-  name: Liqueur de cassis
+  name: Liqueur de fruits rouges & cerise
   parent_id: 201
 
 - id: 204
-  name: Amaretto
+  name: Liqueur de fruits jaunes
   parent_id: 201
 
 - id: 205
-  name: Limoncello
+  name: Liqueur café / cacao
   parent_id: 201
 
 - id: 206
-  name: Triple sec
+  name: Liqueur florale
   parent_id: 201
 
 - id: 207
@@ -128,7 +172,7 @@ categories:
   parent_id: 201
 
 - id: 208
-  name: Crème de menthe
+  name: Liqueur végétale
   parent_id: 201
 
 - id: 210
