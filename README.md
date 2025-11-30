@@ -18,12 +18,6 @@ Menu of the drinks available at home.
   - is_cooled
   - for_guests 
 
-Add a property at the end of each yaml file :
-```bash
-for file in data/drinks/*.yaml; do
-    printf "for_guests: true\n" >> "$file"
-done
-```
 
 Nomenclature des fichiers YAML
 - <category id sur 3 chiffres><nombre sur 3 chiffres>_<name_in_camelcase>
