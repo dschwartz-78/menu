@@ -28,9 +28,11 @@ Create files for the following entries (sorted by location) :
 - KALLAX : Antésite anis, Antésite cola, Antésite bergamote pamplemousse, Antésite pin eucalyptus, Antésite 100 ans, vin chaud, floc de Gascogne, crème de cassis, crème de violette, triple sec, liqueur de châtaigne, apérol, Saint Germain, liqueur de sapin, liqueur de lavande, liqueur de génépi, liqueur de rose, liqueur de thym, liqueur de mélèze, eau de vie de pomme, eau de vie de cerise, Cachaça, Jägermeister
 
 Set the flags : 
-- is_available to true
 - is_hidden to false
 - is_available to true
+
+Populate the tags with these : français, allemand, écossais, irlandais, alcool fort/faible, sans alcool, région (Charentes, Champagne, …).
+Create missing tags.
 
 Write one file at a time, and then you will finally zip all the files in a single zip.
 

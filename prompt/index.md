@@ -1,4 +1,4 @@
-I want to create a webpage, where available drinks are listed. 
+I want to create a webpage, where Carte des boissons are listed. 
 
 My choices :
 - Tech stack
