@@ -1,4 +1,5 @@
 data/drinks/*.yaml
+data/sarah_drinks/*.yaml
 !data/drinks/207000_chartreuse.yaml
 /vendor/
 .DS_Store
