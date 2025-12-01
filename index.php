@@ -147,7 +147,8 @@ function printCategory(
     // Drinks directly in this category
     if (!empty($drinksByCategory[$id] ?? [])) {
         foreach ($drinksByCategory[$id] as $drink) {
-            echo htmlspecialchars(capitalize_name($drink['name']), ENT_QUOTES, 'UTF-8') . "<br>" . PHP_EOL;
+            $prefix = (isset($drink['for_guests']) && !$drink['for_guests']) ? '*' : '';
+            echo htmlspecialchars($prefix . capitalize_name($drink['name']), ENT_QUOTES, 'UTF-8') . "<br>" . PHP_EOL;
         }
         echo PHP_EOL;
     }
