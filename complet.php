@@ -147,7 +147,8 @@ function printCategory(
     // Drinks directly in this category
     if (!empty($drinksByCategory[$id] ?? [])) {
         foreach ($drinksByCategory[$id] as $drink) {
-            echo htmlspecialchars(capitalize_name($drink['name']), ENT_QUOTES, 'UTF-8') . "<br>" . PHP_EOL;
+            $prefix = (isset($drink['for_guests']) && !$drink['for_guests']) ? '*' : '';
+            echo htmlspecialchars($prefix . capitalize_name($drink['name']), ENT_QUOTES, 'UTF-8') . "<br>" . PHP_EOL;
         }
         echo PHP_EOL;
     }
@@ -173,47 +174,21 @@ function printCategory(
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carte des boissons</title>
-    <style>
-        body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            line-height: 1.5;
-            max-width: 60rem;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-        h1, h2, h3, h4 {
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-        h1 {
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 0.25rem;
-        }
-        /* --- Added for automatic dark / light mode --- */
-        :root {
-            color-scheme: light dark;
-        }
-        @media (prefers-color-scheme: dark) {
-            body {
-                background-color: #111111;
-                color: #f5f5f5;
-            }
-            h1 {
-                border-bottom-color: #444444;
-            }
-        }
-        @media (prefers-color-scheme: light) {
-            body {
-                background-color: #ffffff;
-                color: #111111;
-            }
-            h1 {
-                border-bottom-color: #cccccc; /* matches original appearance */
-            }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Carte des boissons</h1>
+
+    <div class="title">Carte des boissons</div>
+
+    <!-- Menu ornament -->
+    <div class="menu-ornament">
+        <span class="menu-ornament-symbol">✦</span>
+    </div>
+
+    <!-- Menu ornament 2 -->
+    <div class="menu-ornament-curly"></div>
+    <div class="menu-ornament-curly2"></div>
+
 
     <?php
     // Render category tree (only categories with drinks)
@@ -239,8 +214,14 @@ function printCategory(
     ?>
 
     <!-- Tap or click me 5 times -->
-    <h3 id="secret-area">Footer</div>
-    <h3 id="another-secret-area"></div>
+    <h3 id="secret-area">Pied de page</h3>
+    Eau entre chaque boisson incluse.
+    <h3 id="another-secret-area"></h3>
+
+
+
+    <a href="#" class="back-to-top">↑</a>
+    <!-- <a href="#" class="back-to-top">▲ Haut de page</a> -->
 
     <!-- Load audio files -->
     <audio id="beep" src="audio/sound.mp3" preload="auto"></audio>
