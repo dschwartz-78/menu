@@ -173,142 +173,9 @@ function printCategory(
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carte des boissons</title>
-    <style>
-        body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            line-height: 1.5;
-            max-width: 60rem;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-        /* Titles */
-        .title {
-            font-size: calc(1.1 * var(--h1-size, 2em)); /* 10% bigger than h1 */
-            text-align: center;
-            font-weight: bold; /* optional */
-        }
-        h1, h2, h3, h4 {
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-        h1 {
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 0.25rem;
-        }
-
-        /* Menu ornament */
-        .menu-ornament {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 1.5rem 0;       /* space above/below the ornament */
-        }
-
-        .menu-ornament::before,
-        .menu-ornament::after {
-            content: "";
-            flex: 1;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.3);  /* line color */
-        }
-
-        .menu-ornament-symbol {
-            margin: 0 0.75rem;     /* space between symbol and lines */
-            font-size: 0.9rem;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: rgba(255, 255, 255, 0.3);
-        }
-        /* Optional: tweak for dark background */
-            .dark .menu-ornament::before,
-            .dark .menu-ornament::after {
-            border-bottom-color: rgba(255, 255, 255, 0.3);
-        }
-        .dark .menu-ornament-symbol {
-            color: rgba(255, 255, 255, 0.6);
-        }
-
-        /* Menu ornament 2 */
-        .menu-ornament-curly {
-            display: flex;
-            justify-content: center;
-            margin: 2rem 0;
-            position: relative;
-            height: 1.5em;          /* adjust ornament height */
-        }
-
-        .menu-ornament-curly::before {
-            content: "{";
-            font-size: 12rem;        /* controls thickness of the brace */
-            font-weight: 100;
-            line-height: 0;
-            display: inline-block;
-            transform: rotate(90deg) scaleX(0.2);  
-            color: rgba(255, 255, 255, 0.3);            /* ornament color */
-        }
-
-        .menu-ornament-curly2 {
-            display: flex;
-            justify-content: center;
-            margin: 2rem 0;
-            position: relative;
-            height: 1.5em;          /* adjust ornament height */
-        }
-
-        .menu-ornament-curly2::before {
-            content: "}";
-            font-size: 12rem;        /* controls thickness of the brace */
-            font-weight: 100;
-            line-height: 0;
-            display: inline-block;
-            transform: rotate(90deg) scaleX(0.2) translate(-20rem);  
-            color: rgba(255, 255, 255, 0.3);            /* ornament color */
-        }
-
-        /* Back to top */
-        .back-to-top {
-            position: fixed;
-            right: 1.5rem;
-            bottom: 1.5rem;
-            padding: 0.6rem 1rem;
-            background: #333;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 999px;
-            font-size: 0.9rem;
-            opacity: 0.8;
-            transition: opacity 0.2s, transform 0.2s;
-        }
-
-        .back-to-top:hover {
-            opacity: 1;
-            transform: translateY(-2px);
-        }
-
-        /* --- Added for automatic dark / light mode --- */
-        :root {
-            color-scheme: light dark;
-        }
-        @media (prefers-color-scheme: dark) {
-            body {
-                background-color: #111111;
-                color: #f5f5f5;
-            }
-            h1 {
-                border-bottom-color: #444444;
-            }
-        }
-        @media (prefers-color-scheme: light) {
-            body {
-                background-color: #ffffff;
-                color: #111111;
-            }
-            h1 {
-                border-bottom-color: #cccccc; /* matches original appearance */
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
+<body>
 
     <div class="title">Carte des boissons</div>
 
@@ -352,7 +219,8 @@ function printCategory(
 
 
 
-    <a href="#top" class="back-to-top">↑</a>
+    <a href="#" class="back-to-top">↑</a>
+    <!-- <a href="#" class="back-to-top">▲ Haut de page</a> -->
 
     <!-- Load audio files -->
     <audio id="beep" src="audio/sound.mp3" preload="auto"></audio>
