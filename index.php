@@ -213,15 +213,17 @@ function printCategory(
     }
     ?>
 
-    <!-- Tap or click me 5 times -->
-    <h3 id="secret-area">Pied de page</h3>
-    Eau entre chaque boisson incluse.
-    <h3 id="another-secret-area"></h3>
+    <br><br>
+    <hr style="height: 1px; color: rgba(255, 255, 255, 0.3);">
+    <p style="font-style: italic;">Eau entre chaque boisson incluse.</p>
 
-
-
+    <!-- Back to top -->
     <a href="#" class="back-to-top">↑</a>
     <!-- <a href="#" class="back-to-top">▲ Haut de page</a> -->
+
+    <!-- Tap or click me 5 times -->
+    <h3 id="secret-area"></h3>
+    <h3 id="another-secret-area"></h3>
 
     <!-- Load audio files -->
     <audio id="beep" src="audio/sound.mp3" preload="auto"></audio>
