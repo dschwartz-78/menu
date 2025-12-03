@@ -131,6 +131,25 @@ function capitalize_name(string $name): string {
 }
 
 /**
+ * Convert string to kebab case
+ */
+function toKebabCase(string $string): string
+{
+    // 1. Normalize accents (é → e, ç → c, etc.)
+    $string = iconv('UTF-8', 'ASCII//TRANSLIT//IGNORE', $string);
+
+    // 2. Replace non-letter/digit characters with a hyphen
+    $string = preg_replace('/[^a-zA-Z0-9]+/', '-', $string);
+
+    // 3. Trim hyphens at start or end
+    $string = trim($string, '-');
+
+    // 4. Convert to lowercase
+    return strtolower($string);
+}
+
+
+/**
  * Recursively prints a category heading and its drinks, then its children.
  * $level controls the heading level: 1 -> <h1>, 2 -> <h2>, etc.
  */
@@ -145,8 +164,10 @@ function printCategory(
     // Decide which heading to use (max h6)
     $headingLevel = max(1, min(6, $level));
     $tag = 'h' . $headingLevel;
+    $title = htmlspecialchars($category['name'], ENT_QUOTES, 'UTF-8');
+    $idTag = toKebabCase($title);
 
-    echo '<' . $tag . '>' . htmlspecialchars($category['name'], ENT_QUOTES, 'UTF-8') . '</' . $tag . '>' . PHP_EOL;
+    echo '<' . $tag . ' id="' . $idTag . '">' . $title . '</' . $tag . '>' . PHP_EOL;
 
     // Drinks directly in this category
     if (!empty($drinksByCategory[$id] ?? [])) {
