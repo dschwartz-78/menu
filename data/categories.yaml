@@ -148,7 +148,7 @@ categories:
   parent_id: 200
 
 - id: 202
-  name: Liqueur d’agrumes
+  name: Liqueur d'agrumes
   parent_id: 201
 
 - id: 203

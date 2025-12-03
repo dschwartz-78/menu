@@ -5,6 +5,7 @@ body {
     margin: 2rem auto;
     padding: 0 1rem;
 }
+
 /* Titles */
 .title {
     font-size: calc(1.1 * var(--h1-size, 2em)); /* 10% bigger than h1 */
@@ -49,43 +50,6 @@ h1 {
 }
 .dark .menu-ornament-symbol {
     color: rgba(255, 255, 255, 0.6);
-}
-
-/* Menu ornament 2 */
-.menu-ornament-curly {
-    display: flex;
-    justify-content: center;
-    margin: 2rem 0;
-    position: relative;
-    height: 1.5em;          /* adjust ornament height */
-}
-
-.menu-ornament-curly::before {
-    content: "{";
-    font-size: 12rem;        /* controls thickness of the brace */
-    font-weight: 100;
-    line-height: 0;
-    display: inline-block;
-    transform: rotate(90deg) scaleX(0.2);  
-    color: rgba(255, 255, 255, 0.3);            /* ornament color */
-}
-
-.menu-ornament-curly2 {
-    display: flex;
-    justify-content: center;
-    margin: 2rem 0;
-    position: relative;
-    height: 1.5em;          /* adjust ornament height */
-}
-
-.menu-ornament-curly2::before {
-    content: "}";
-    font-size: 12rem;        /* controls thickness of the brace */
-    font-weight: 100;
-    line-height: 0;
-    display: inline-block;
-    transform: rotate(90deg) scaleX(0.2) translate(-20rem);  
-    color: rgba(255, 255, 255, 0.3);            /* ornament color */
 }
 
 /* Back to top */

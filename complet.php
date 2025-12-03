@@ -6,6 +6,7 @@
 // ---------------------------------------------------------
 $categoriesFile  = __DIR__ . '/data/categories.yaml';
 $drinksDirectory = __DIR__ . '/data/drinks';
+// $drinksDirectory = __DIR__ . '/data/sarah_drinks';
 
 // ---------------------------------------------------------
 // Helper: ensure yaml extension
@@ -67,9 +68,11 @@ if (is_dir($drinksDirectory)) {
         if (isset($drink['is_hidden']) && $drink['is_hidden']) {
             continue;
         }
-        // if (isset($drink['for_guests']) && !$drink['for_guests']) {
-        //     continue;
-        // }
+        if (basename(__FILE__) === "index.php") {
+            if (isset($drink['for_guests']) && !$drink['for_guests']) {
+                continue;
+            }
+        }
 
         $categoryId = $drink['category_id'] ?? null;
         if ($categoryId !== null && isset($categoriesById[$categoryId])) {
@@ -147,7 +150,7 @@ function printCategory(
     // Drinks directly in this category
     if (!empty($drinksByCategory[$id] ?? [])) {
         foreach ($drinksByCategory[$id] as $drink) {
-            $prefix = (isset($drink['for_guests']) && !$drink['for_guests']) ? '*' : '';
+            $prefix = (isset($drink['for_guests']) && !$drink['for_guests']) ? '✴︎ ' : '';
             echo htmlspecialchars($prefix . capitalize_name($drink['name']), ENT_QUOTES, 'UTF-8') . "<br>" . PHP_EOL;
         }
         echo PHP_EOL;
@@ -174,6 +177,7 @@ function printCategory(
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carte des boissons</title>
+    <link rel="icon" href="favemoji.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -182,12 +186,8 @@ function printCategory(
 
     <!-- Menu ornament -->
     <div class="menu-ornament">
-        <span class="menu-ornament-symbol">✦</span>
+        <span class="menu-ornament-symbol">✦✦✦</span>
     </div>
-
-    <!-- Menu ornament 2 -->
-    <div class="menu-ornament-curly"></div>
-    <div class="menu-ornament-curly2"></div>
 
 
     <?php
@@ -213,19 +213,20 @@ function printCategory(
     }
     ?>
 
+    <br><br>
+    <hr style="height: 0px; color: rgba(255, 255, 255, 0.3);">
+    <p style="font-style: italic;">Eau entre chaque boisson incluse.</p>
+
+    <!-- Back to top -->
+    <a href="#" class="back-to-top">↑</a>
+
     <!-- Tap or click me 5 times -->
-    <h3 id="secret-area">Pied de page</h3>
-    Eau entre chaque boisson incluse.
+    <h3 id="secret-area"></h3>
     <h3 id="another-secret-area"></h3>
 
-
-
-    <a href="#" class="back-to-top">↑</a>
-    <!-- <a href="#" class="back-to-top">▲ Haut de page</a> -->
-
     <!-- Load audio files -->
-    <audio id="beep" src="audio/sound.mp3" preload="auto"></audio>
-    <audio id="plouf" src="audio/sound.mp3" preload="auto"></audio>
+    <audio id="beep" src="data/audio/sound.mp3" preload="auto"></audio>
+    <audio id="plouf" src="data/audio/sound.mp3" preload="auto"></audio>
 
     <!-- Audio triggers -->
     <script>
