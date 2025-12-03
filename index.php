@@ -135,13 +135,28 @@ function capitalize_name(string $name): string {
  */
 function toKebabCase(string $string): string
 {
-    // 1. Normalize accents (é → e, ç → c, etc.)
-    $string = iconv('UTF-8', 'ASCII//TRANSLIT//IGNORE', $string);
+    // Replace accented characters explicitly
+    $replacements = [
+        'é' => 'e', 'è' => 'e', 'ê' => 'e', 'ë' => 'e',
+        'à' => 'a', 'â' => 'a', 'ä' => 'a',
+        'î' => 'i', 'ï' => 'i',
+        'ô' => 'o', 'ö' => 'o',
+        'ù' => 'u', 'û' => 'u', 'ü' => 'u',
+        'ç' => 'c',
+        'É' => 'e', 'È' => 'e', 'Ê' => 'e', 'Ë' => 'e',
+        'À' => 'a', 'Â' => 'a', 'Ä' => 'a',
+        'Î' => 'i', 'Ï' => 'i',
+        'Ô' => 'o', 'Ö' => 'o',
+        'Ù' => 'u', 'Û' => 'u', 'Ü' => 'u',
+        'Ç' => 'c',
+    ];
 
-    // 2. Replace non-letter/digit characters with a hyphen
+    $string = strtr($string, $replacements);
+
+    // Replace everything non-alphanumeric with hyphens
     $string = preg_replace('/[^a-zA-Z0-9]+/', '-', $string);
 
-    // 3. Trim hyphens at start or end
+    // Trim hyphens at start or end
     $string = trim($string, '-');
 
     // 4. Convert to lowercase
