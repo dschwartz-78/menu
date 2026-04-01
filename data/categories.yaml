@@ -227,6 +227,10 @@ categories:
   name: Marsala
   parent_id: 240
 
+- id: 260
+  name: Cocktail
+  parent_id: 200
+
 # Vins et effervescents
 
 - id: 300
@@ -350,7 +354,7 @@ categories:
   parent_id: 500
 
 - id: 504
-  name: Ginger beer (sans alcool)
+  name: Bière (sans alcool)
   parent_id: 500
 
 - id: 505
